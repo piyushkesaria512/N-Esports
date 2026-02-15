@@ -1,6 +1,5 @@
 import React from 'react'
 import FriendRequests from './FriendRequests'
-import News from './News'
 import Ad from './Ad'
 import UserInfoCard from "./UserInfoCard"
 import UserMediaCard from "./UserMediaCard"
@@ -13,7 +12,6 @@ const RightMenu = ({ userId }: { userId?: string }) => {
                 <UserMediaCard userId={userId} />
             </>) : null}
             <FriendRequests />
-            <News />
             <Ad size="md" />
         </div>
     )

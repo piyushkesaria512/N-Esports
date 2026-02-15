@@ -13,10 +13,13 @@ const ProfilePage = () => {
                     <div className="flex flex-col items-center justify-center">
                         <div className="w-full h-64 relative">
                             <Image src="/images/background.jpg" alt=' ' fill className=' rounded-md object-cover' />
-                            <Image src="/images/N1.jpg" alt=' ' width={128} height={128} className=' w-32 h-32 rounded-full absolute left-0 right-0 m-auto -bottom-16 ring-4 ring-black object-cover' />
+                            <Image src="/images/N1.jpg" alt=' ' width={128} height={128} className=' w-32 h-32 rounded-full absolute left-0 right-0 m-auto -bottom-10 ring-4 ring-black object-cover' />
                         </div>
-                        <h1 className='mt-20 mb-4 text-2xl font-medium' >Piyush Kesaria</h1>
                     </div>
+                    <div className="mt-20 mb-4   ">
+                        <h1 className=' text-2xl font-medium  ' >Piyush Kesaria</h1>
+                    </div>
+                        
                     <Feeds />
                 </div>
             </div>
